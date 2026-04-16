@@ -219,4 +219,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost jupyter
 Shresth Kuma
 B.Tech — [Computer Science and Engineering]  
 [Lovely Professional University]  
-[www.linkedin.com/in/deeparsh-singh09] | [https://github.com/Deeparsh0903]
+[https://www.linkedin.com/in/shresth-sharma-bb853b334/] | [https://github.com/shresthkumar123]
