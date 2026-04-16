@@ -216,7 +216,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost jupyter
 
 ## 👨‍💻 Author
 
-Deeparsh Singh  
+Shresth Kuma
 B.Tech — [Computer Science and Engineering]  
 [Lovely Professional University]  
 [www.linkedin.com/in/deeparsh-singh09] | [https://github.com/Deeparsh0903]
